@@ -1,5 +1,5 @@
 
-FROM sonarsource/sonar-scanner-cli:12.2.0.4256_8.1.0
+FROM sonarsource/sonar-scanner-cli:12.4.0.4321_8.4.0
 
 USER root
 
