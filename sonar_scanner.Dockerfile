@@ -22,7 +22,8 @@ sonar-scanner \
   -Dsonar.projectKey="${SONAR_PROJECT_KEY}" \
   -Dsonar.projectVersion="${SONAR_PROJECT_VERSION}" \
   -Dsonar.python.version="${SONAR_PYTHON_VERSION:-3.12}" \
-  -Dsonar.qualitygate.wait=true
+  -Dsonar.qualitygate.wait=true \
+  "$@"
 EOF
 
 RUN chown scanner-cli: $SCRIPT_PATH
