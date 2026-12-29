@@ -14,6 +14,8 @@ then
   exit 1
 fi
 
+git config --global --add safe.directory "$CI_PROJECT_DIR"
+
 export SONAR_USER_HOME="${CI_PROJECT_DIR}/.sonar"
 export SONAR_PROJECT_VERSION="${CI_COMMIT_SHORT_SHA}"
 
